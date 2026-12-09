@@ -1,0 +1,16 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Scope of this license
+
+1. The aggregate tables in data/ are derived from the Berkeley Carbon Trading Project's Voluntary Registry Offsets Database (VROD), version v2026-10. That database is released by its authors under CC BY 4.0:
+   "Released under Creative Commons Attribution (CC BY 4.0) license."
+   Source: https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database
+
+2. The reshaped tables, README.md and CITATION.cff in this repository are also released under CC BY 4.0. You are free to share and adapt them, including commercially, provided you give appropriate credit.
+
+Attribution to include when reusing this data:
+   Source: Berkeley Carbon Trading Project, Voluntary Registry Offsets Database (CC BY 4.0), https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database
+   Reshape: OffsetMap open data, CC BY 4.0, https://offsetmap.com/
+
+No warranty is given. The license above applies to the data and documentation only.

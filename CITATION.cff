@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and the source VROD database."
+title: "OffsetMap open data: voluntary carbon offsets by registry"
+type: dataset
+abstract: "Aggregate issuances, retirements and project counts by voluntary registry, derived from the Berkeley Carbon Trading Project's Voluntary Registry Offsets Database v2026-10."
+version: "1.0.0"
+date-released: 2026-12-08
+license: CC-BY-4.0
+url: "https://offsetmap.com/"
+authors:
+  - name: "OffsetMap"
+    website: "https://offsetmap.com/"
+references:
+  - type: dataset
+    title: "Voluntary Registry Offsets Database v2026-10"
+    authors:
+      - family-names: Quartson
+        given-names: Pamela
+      - family-names: Haya
+        given-names: Barbara K
+      - family-names: Bernard
+        given-names: Tyler
+      - family-names: Abayo
+        given-names: Aline
+      - family-names: Rong
+        given-names: Xinyun
+      - family-names: So
+        given-names: Ivy S
+      - family-names: Elias
+        given-names: Micah
+    year: 2026
+    publisher:
+      name: "Berkeley Carbon Trading Project, University of California, Berkeley"
+    url: "https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database"
+    license: CC-BY-4.0
